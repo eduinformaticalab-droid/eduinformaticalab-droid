@@ -1,8 +1,3 @@
-# Eduardo Beceiro Fernández
-
-Soy Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) y busco trabajo en desarrollo de software, especialmente con Java y Android.
-Tengo experiencia práctica con Java, Kotlin, Android Studio, SQL y Git, y sigo desarrollando proyectos para aplicar y ampliar estos conocimientos.
-
 ## Proyectos
 
 ### EntrenamientoApp
